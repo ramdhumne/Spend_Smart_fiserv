@@ -1,0 +1,78 @@
+Date,Merchant,Amount,Category
+2026-01-01,Zomato,450,Food
+2026-01-01,Amazon,2200,Shopping
+2026-01-02,Uber,180,Travel
+2026-01-02,Swiggy,320,Food
+2026-01-02,Netflix,649,Subscriptions
+2026-01-03,BigBasket,1850,Groceries
+2026-01-03,Starbucks,540,Food
+2026-01-04,Uber,220,Travel
+2026-01-04,Zomato,380,Food
+2026-01-04,Spotify,119,Subscriptions
+2026-01-05,PVR Cinemas,750,Entertainment
+2026-01-05,Swiggy,290,Food
+2026-01-05,Ola,350,Travel
+2026-01-06,Reliance Mart,960,Groceries
+2026-01-06,Zomato,410,Food
+2026-01-07,Uber,190,Travel
+2026-01-07,Dominos,520,Food
+2026-01-08,Amazon,3500,Shopping
+2026-01-08,Swiggy,340,Food
+2026-01-08,Jio,399,Utilities
+2026-01-09,Zomato,480,Food
+2026-01-09,Uber,260,Travel
+2026-01-10,Myntra,1800,Shopping
+2026-01-10,Swiggy,310,Food
+2026-01-10,Electricity Bill,1200,Utilities
+2026-01-11,Zomato,390,Food
+2026-01-11,Ola,420,Travel
+2026-01-11,BookMyShow,600,Entertainment
+2026-01-12,Uber,200,Travel
+2026-01-12,Swiggy,350,Food
+2026-01-12,Amazon Prime,1499,Subscriptions
+2026-01-13,BigBasket,2100,Groceries
+2026-01-13,Zomato,440,Food
+2026-01-14,Uber,240,Travel
+2026-01-14,Starbucks,480,Food
+2026-01-14,Flipkart,4200,Shopping
+2026-01-15,Swiggy,360,Food
+2026-01-15,Ola,310,Travel
+2026-01-15,Water Bill,450,Utilities
+2026-01-16,Zomato,500,Food
+2026-01-16,Uber,280,Travel
+2026-01-17,Amazon,1500,Shopping
+2026-01-17,Swiggy,290,Food
+2026-01-17,Gym Membership,1500,Subscriptions
+2026-01-18,Zomato,420,Food
+2026-01-18,Ola,380,Travel
+2026-01-18,PVR Cinemas,850,Entertainment
+2026-01-19,Uber,200,Travel
+2026-01-19,Swiggy,330,Food
+2026-01-19,Croma,5500,Shopping
+2026-01-20,BigBasket,1650,Groceries
+2026-01-20,Zomato,460,Food
+2026-01-21,Uber,210,Travel
+2026-01-21,Dominos,580,Food
+2026-01-22,Swiggy,300,Food
+2026-01-22,Ola,290,Travel
+2026-01-22,Hotstar,299,Subscriptions
+2026-01-23,Zomato,370,Food
+2026-01-23,Uber,230,Travel
+2026-01-24,Amazon,2800,Shopping
+2026-01-24,Swiggy,340,Food
+2026-01-25,Zomato,490,Food
+2026-01-25,Ola,450,Travel
+2026-01-25,BookMyShow,900,Entertainment
+2026-01-26,Uber,260,Travel
+2026-01-26,Swiggy,380,Food
+2026-01-26,Flipkart,1200,Shopping
+2026-01-27,BigBasket,1900,Groceries
+2026-01-27,Zomato,430,Food
+2026-01-28,Uber,190,Travel
+2026-01-28,Starbucks,520,Food
+2026-01-29,Swiggy,350,Food
+2026-01-29,Ola,340,Travel
+2026-01-29,Internet Bill,999,Utilities
+2026-01-30,Zomato,400,Food
+2026-01-30,Uber,220,Travel
+2026-01-30,Amazon,1800,Shopping
